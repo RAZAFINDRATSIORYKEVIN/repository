@@ -1,1 +1,1 @@
-# repostory
+# repository
